@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/tab_dp"
+        android:title="dp"
+        android:icon="@android:drawable/ic_menu_view"/>
+
+    <item
+        android:id="@+id/tab_text"
+        android:title="Text"
+        android:icon="@android:drawable/ic_menu_my_calendar"/>
+
+    <item
+        android:id="@+id/tab_background_color"
+        android:title="bg_color"
+        android:icon="@android:drawable/ic_menu_preferences"/>
+
+    <item
+        android:id="@+id/tab_input"
+        android:title="inputs"
+        android:icon="@android:drawable/ic_dialog_alert"/>
+
+</menu>
