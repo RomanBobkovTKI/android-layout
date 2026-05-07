@@ -28,13 +28,6 @@ fun TextDemoScreen() {
             .padding(16.dp)
     ) {
 
-        Text(
-            text = "DEMO TEXT",
-            fontSize = textSize.sp
-        )
-
-        Spacer(modifier = Modifier.height(24.dp))
-
         Text("Text size: ${textSize.toInt()} sp")
 
         Slider(
@@ -55,6 +48,14 @@ fun TextDemoScreen() {
                 prefs.edit().putFloat("text_size", textSize).apply()
             },
             label = { Text("Enter text size (sp)") }
+        )
+
+        Spacer(modifier = Modifier.height(32.dp))
+
+        Text(
+            text = "DEMO TEXT",
+            fontSize = textSize.sp,
+            color = MaterialTheme.colorScheme.onBackground
         )
     }
 }
